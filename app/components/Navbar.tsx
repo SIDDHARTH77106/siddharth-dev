@@ -1,4 +1,6 @@
 "use client";
+// File ke top par ye line add karein
+import { Download } from 'lucide-react';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Github, Linkedin, FileText, Menu, X, ArrowUpRight } from 'lucide-react';
