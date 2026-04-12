@@ -102,7 +102,7 @@ export default function About() {
                    <div className="flex justify-between items-center mb-3 mt-1">
                      <p className="text-cyan-400 text-sm font-mono">dwi4u.com</p>
                      <span className="text-xs font-mono text-gray-400 bg-gray-800/50 px-2 py-1 rounded border border-gray-700/50">
-                       2024 - 2025
+                       2025 - 2026
                      </span>
                    </div>
                    
@@ -114,12 +114,12 @@ export default function About() {
                 {/* Internship 2: Alarth Green */}
                 <div className="relative group">
                    <div className="absolute -left-[31px] top-1.5 w-4 h-4 border-2 border-[#030712] rounded-full bg-green-500"></div>
-                   <h4 className="text-white font-bold text-lg">Web Developer</h4> {/* Aap yahan apna exact role daal sakte hain */}
+                   <h4 className="text-white font-bold text-lg">Front-end Developer intern</h4> {/* Aap yahan apna exact role daal sakte hain */}
                    
                    <div className="flex justify-between items-center mb-3 mt-1">
                      <p className="text-cyan-400 text-sm font-mono">Alarth Green</p>
                      <span className="text-xs font-mono text-gray-400 bg-gray-800/50 px-2 py-1 rounded border border-gray-700/50">
-                       2023 - 2024 {/* Aap yahan apna exact date/year daal sakte hain */}
+                       2026 {/* Aap yahan apna exact date/year daal sakte hain */}
                      </span>
                    </div>
                    
