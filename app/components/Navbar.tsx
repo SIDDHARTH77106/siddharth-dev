@@ -96,7 +96,7 @@ export default function Navbar() {
             {/* Premium Resume Button with Shimmer */}
             <a 
               href={personalInfo.resume}
-              download="Siddharth_Resume.pdf"
+              download="Siddharth_Resume IT.pdf"
               className="group relative inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-cyan-600 to-blue-600 text-white font-semibold text-xs overflow-hidden shadow-lg shadow-cyan-500/20 hover:shadow-cyan-500/40 transition-all hover:-translate-y-0.5"
             >
               {/* Shimmer Effect */}
