@@ -1,9 +1,7 @@
 "use client";
-// File ke top par ye line add karein
-import { Download } from 'lucide-react';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Github, Linkedin, FileText, Menu, X, ArrowUpRight } from 'lucide-react';
+import { Github, Linkedin, FileText, Menu, X, Download } from 'lucide-react';
 import { personalInfo } from '../data';
 
 // Navigation Links
@@ -45,7 +43,7 @@ export default function Navbar() {
           {/* --- LOGO --- */}
           <a href="#hero" className="relative group z-50">
             <span className="text-xl md:text-2xl font-bold text-white tracking-tight">
-              Siddharth
+              Siddharath
               <span className="text-cyan-400 group-hover:text-cyan-300 transition-colors">.Dev</span>
             </span>
             <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-cyan-400 to-blue-500 transition-all group-hover:w-full"></span>
@@ -86,6 +84,7 @@ export default function Navbar() {
                   key={idx}
                   href={social.href} 
                   target="_blank"
+                  rel="noreferrer"
                   className="p-2 text-gray-400 hover:text-white hover:bg-white/10 rounded-full transition-all hover:scale-110"
                 >
                   <social.icon size={20} />
@@ -94,9 +93,10 @@ export default function Navbar() {
             </div>
 
             {/* Premium Resume Button with Shimmer */}
+            {/* YAHAN PATH UPDATE KIYA GAYA HAI */}
             <a 
-              href={personalInfo.resume}
-              download="Siddharth_Resume IT.pdf"
+              href="/Siddharth_Resume (1).pdf"
+              download="Siddharth_Resume.pdf"
               className="group relative inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-cyan-600 to-blue-600 text-white font-semibold text-xs overflow-hidden shadow-lg shadow-cyan-500/20 hover:shadow-cyan-500/40 transition-all hover:-translate-y-0.5"
             >
               {/* Shimmer Effect */}
@@ -152,17 +152,18 @@ export default function Navbar() {
                 transition={{ delay: 0.5 }}
                 className="flex gap-6 mt-8 justify-center"
               >
-                <a href={personalInfo.github} className="p-3 bg-white/5 rounded-full text-white"><Github size={24} /></a>
-                <a href={personalInfo.linkedin} className="p-3 bg-white/5 rounded-full text-white"><Linkedin size={24} /></a>
+                <a href={personalInfo.github} target="_blank" rel="noreferrer" className="p-3 bg-white/5 rounded-full text-white"><Github size={24} /></a>
+                <a href={personalInfo.linkedin} target="_blank" rel="noreferrer" className="p-3 bg-white/5 rounded-full text-white"><Linkedin size={24} /></a>
               </motion.div>
 
+              {/* YAHAN BHI PATH UPDATE KIYA GAYA HAI */}
               <motion.a 
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.6 }}
-                href={personalInfo.resume}
+                href="/Siddharth_Resume (1).pdf"
                 download="Siddharth_Resume.pdf"
-                className="mt-4 flex items-center gap-2 text-cyan-400 border border-cyan-500/30 px-6 py-3 rounded-full mx-auto"
+                className="mt-4 flex items-center gap-2 text-cyan-400 border border-cyan-500/30 px-6 py-3 rounded-full mx-auto hover:bg-cyan-500/10 transition-colors"
               >
                 <Download size={18} /> Download Resume
               </motion.a>
