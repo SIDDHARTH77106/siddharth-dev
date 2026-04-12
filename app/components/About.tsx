@@ -36,7 +36,7 @@ export default function About() {
             <User size={14} /> Professional Ethos
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-white text-center">
-             Driven by <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500">Impact</span>
+              Driven by <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500">Impact</span>
           </h2>
         </motion.div>
 
@@ -57,10 +57,10 @@ export default function About() {
             
             <div className="prose prose-invert text-gray-300 text-lg leading-relaxed mb-8 font-light">
               <p>
-                I am a disciplined developer focused on building scalable web and mobile applications[cite: 6]. My transition from Electronics to Full-Stack Development has equipped me with a strong analytical foundation for solving complex problems.
+                I am a disciplined developer focused on building scalable web and mobile applications. My transition from Electronics to Full-Stack Development has equipped me with a strong analytical foundation for solving complex problems.
               </p>
               <p className="mt-6 border-l-4 border-blue-500/50 pl-6 italic text-gray-400">
-                "I am seeking an opportunity to work on real-world projects where I can leverage my technical skills to deliver high-quality, pixel-perfect solutions."[cite: 8]
+                "I am seeking an opportunity to work on real-world projects where I can leverage my technical skills to deliver high-quality, pixel-perfect solutions."
               </p>
             </div>
 
@@ -93,15 +93,41 @@ export default function About() {
               </h3>
               
               <div className="relative pl-6 border-l-2 border-gray-800 space-y-8">
-                {/* Internship */}
+                
+                {/* Internship 1: dwi4u.com */}
                 <div className="relative group">
                    <div className="absolute -left-[31px] top-1.5 w-4 h-4 border-2 border-[#030712] rounded-full bg-green-500"></div>
-                   <h4 className="text-white font-bold text-lg">Frontend Intern</h4>
-                   <p className="text-cyan-400 text-sm font-mono mb-2">dwi4u.com • Remote</p>
+                   <h4 className="text-white font-bold text-lg">Frontend Developer Intern</h4>
+                   
+                   <div className="flex justify-between items-center mb-3 mt-1">
+                     <p className="text-cyan-400 text-sm font-mono">dwi4u.com</p>
+                     <span className="text-xs font-mono text-gray-400 bg-gray-800/50 px-2 py-1 rounded border border-gray-700/50">
+                       2024 - 2025
+                     </span>
+                   </div>
+                   
                    <p className="text-gray-400 text-base leading-relaxed">
-                     Developed responsive UI using React.js and Tailwind CSS, and converted Figma designs into reusable components. Integrated frontend with REST APIs.
+                     Developed responsive UI using React.js and Tailwind CSS, and converted Figma designs into reusable components. Integrated frontend with REST APIs for seamless data flow.
                    </p>
                 </div>
+
+                {/* Internship 2: Alarth Green */}
+                <div className="relative group">
+                   <div className="absolute -left-[31px] top-1.5 w-4 h-4 border-2 border-[#030712] rounded-full bg-green-500"></div>
+                   <h4 className="text-white font-bold text-lg">Web Developer</h4> {/* Aap yahan apna exact role daal sakte hain */}
+                   
+                   <div className="flex justify-between items-center mb-3 mt-1">
+                     <p className="text-cyan-400 text-sm font-mono">Alarth Green</p>
+                     <span className="text-xs font-mono text-gray-400 bg-gray-800/50 px-2 py-1 rounded border border-gray-700/50">
+                       2023 - 2024 {/* Aap yahan apna exact date/year daal sakte hain */}
+                     </span>
+                   </div>
+                   
+                   <p className="text-gray-400 text-base leading-relaxed">
+                     Contributed to the development of web applications and optimized system performance. Worked on creating user-friendly interfaces and managing project features.
+                   </p>
+                </div>
+
               </div>
             </motion.div>
 
@@ -115,16 +141,16 @@ export default function About() {
               </h3>
               <div className="flex justify-between items-start">
                 <div>
-                  <h4 className="text-base font-bold text-white">B.Tech in Electronics</h4>
+                  <h4 className="text-base font-bold text-white">B.Tech in Electronics Engineering</h4>
                   <p className="text-sm text-gray-400 mt-1">Gurukul Kangri Vishwavidyalaya</p>
                 </div>
                 <span className="text-xs font-mono text-cyan-400 bg-cyan-950/30 px-3 py-1.5 rounded border border-cyan-900/50">
-                  2021-25
+                  Completed 2025
                 </span>
               </div>
             </motion.div>
 
-            {/* 3. Core Stack (ALL Skills Added) */}
+            {/* 3. Core Stack */}
             <motion.div 
               initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
               className="bg-gray-900/40 backdrop-blur-md border border-gray-800 p-8 rounded-3xl"
@@ -134,20 +160,20 @@ export default function About() {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 {[
-                  "React.js",       // [cite: 17]
-                  "React Native",   // [cite: 17]
-                  "Tailwind CSS",   // [cite: 17]
-                  "JavaScript (ES6+)", // [cite: 19]
-                  "Node.js",        // [cite: 18]
-                  "Express.js",     // [cite: 18]
-                  "MongoDB",        // [cite: 18]
-                  "MySQL",          // [cite: 20]
-                  "REST APIs",      // [cite: 18]
-                  "C++",            // [cite: 19]
-                  "Java",           // [cite: 19]
-                  "Git & GitHub",   // [cite: 21]
-                  "Postman",        // [cite: 21]
-                  "AWS (Basics)"    // [cite: 22]
+                  "React.js",
+                  "React Native",
+                  "Tailwind CSS",
+                  "JavaScript (ES6+)",
+                  "Node.js",
+                  "Express.js",
+                  "MongoDB",
+                  "MySQL",
+                  "REST APIs",
+                  "C++",
+                  "Java",
+                  "Git & GitHub",
+                  "Postman",
+                  "AWS (Basics)"
                 ].map((item, i) => (
                   <span 
                     key={i} 
