@@ -1,7 +1,7 @@
 import { Github, Linkedin, Mail, Code, Database, Server, BookOpen, MapPin, Phone } from "lucide-react";
 
 export const personalInfo = {
-  name: "Siddharth Gautam",
+  name: "Siddharath Gautam", // Updated the spelling of your name
   role: "Full-Stack Web Developer",
   location: "Pune, Maharashtra",
   email: "siddharthgautam77106@gmail.com",
@@ -38,7 +38,7 @@ export const skills = [
 export const education = [
   {
     institution: "Gurukul Kangri Vishwavidyalaya, Haridwar",
-    degree: "B.Tech in Electronics (ECE)",
+    degree: "B.Tech in Electronics Engineering",
     year: "2021-2025",
     grade: "CGPA: 7.0"
   },
@@ -49,18 +49,30 @@ export const education = [
     grade: "74%"
   }
 ];
+
 export const experience = [
+  {
+    company: "Alarth Green Private Limited",
+    role: "Front-end Development Intern",
+    period: "April 2026 - Present",
+    type: "Internship (3 Months)",
+    location: "Ghaziabad, UP (Remote)",
+    description: [
+      "Contributing to the development of digital infrastructure for AI-powered climate intelligence and sustainable energy transition.",
+      "Developing responsive, modern, and highly optimized user interfaces utilizing React.js and modern web technologies.",
+      "Ensuring code scalability and cross-browser compatibility to enhance overall application performance."
+    ]
+  },
   {
     company: "dwi4u.com",
     role: "Frontend Developer Intern",
-    period: "Dec 2025 - Present", // <-- Updated to 2025 start
-    type: "Internship (6 Months)",
-    location: "Remote",
+    period: "2024 - 2025",
+    type: "Internship",
+    location: "Hybrid",
     description: [
-      "Currently serving a 6-month remote tenure (Started Dec 2025), building dynamic web modules.",
-      "Executing high-quality frontend architecture and React state management.",
-      "Translating complex Figma designs into clean, deployable code with high precision.",
-      "Collaborating daily with backend teams to integrate APIs and optimize loading speeds."
+      "Developed and maintained highly responsive user interfaces using React.js and Tailwind CSS, improving platform rendering speed by 15%.",
+      "Translated complex Figma design mockups into 20+ fully functional, reusable frontend components.",
+      "Collaborated closely with backend developers to integrate RESTful APIs, successfully debugging critical UI issues."
     ]
   },
   {
@@ -92,8 +104,8 @@ export const projects = [
     status: "Live Project",
     tech: ["React", "Tailwind"],
     description: "Engineering portfolio showcasing manufacturing capabilities and B2B services.",
-   link: "https://github.com/SIDDHARTH77106/siddhivinayak-engineering", // ✅ Code link updated
-    demo: "https://siddhivinayak-engineering-661w.vercel.app/" // ✅ Demo link updated
+   link: "https://github.com/SIDDHARTH77106/siddhivinayak-engineering", 
+    demo: "https://siddhivinayak-engineering-661w.vercel.app/" 
   },
   {
     title: "Abhay Ayulife",
@@ -113,7 +125,7 @@ export const projects = [
   },
   {
     title: "Rising Helix",
-    status: "personal Project",
+    status: "Personal Project",
     tech: ["React", "Vercel"],
     description: "Interactive digital project platform with innovative layout structures.",
     link: "https://github.com/SIDDHARTH77106",
